@@ -1,3 +1,9 @@
+> [!NOTE]
+> **Archived – no longer maintained.** This was a started, unfinished experiment for a Windows port of Caelum.
+> The code stays available for reference, but there will be no updates or security fixes.
+>
+> *Archiviert – wird nicht mehr gepflegt. Angefangenes, nicht fertiggestelltes Experiment für einen Windows-Port von Caelum.*
+
 <div align="center">
 
 <img src="docs/assets/icon-512.png" width="120" alt="Caelum" />
